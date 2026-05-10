@@ -1,0 +1,17 @@
+{
+  "name": "extract-from-pdfs",
+  "version": "1.0.0",
+  "displayName": "Extract from PDFs",
+  "description": "Extract structured data from scientific PDF collections using Claude's vision capabilities. Supports systematic literature reviews, meta-analyses, and database creation with validation metrics.",
+  "author": "brunoasm",
+  "source": "https://github.com/brunoasm/my_claude_skills",
+  "license": "Apache-2.0",
+  "keywords": ["pdf", "extraction", "scientific", "literature-review", "database"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "extract-from-pdfs",
+      "description": "Activate the PDF data extraction workflow"
+    }
+  ]
+}

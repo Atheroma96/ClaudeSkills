@@ -1,0 +1,17 @@
+{
+  "name": "biogeobears",
+  "version": "1.0.0",
+  "displayName": "BioGeoBEARS",
+  "description": "Set up and execute phylogenetic biogeographic analyses using BioGeoBEARS in R. Handles input validation, folder organization, RMarkdown generation, and ancestral range reconstruction.",
+  "author": "brunoasm",
+  "source": "https://github.com/brunoasm/my_claude_skills",
+  "license": "Apache-2.0",
+  "keywords": ["bioinformatics", "biogeography", "phylogeny", "R", "ancestral-ranges"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "biogeobears",
+      "description": "Activate the BioGeoBEARS biogeographic analysis workflow"
+    }
+  ]
+}

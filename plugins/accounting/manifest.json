@@ -1,0 +1,17 @@
+{
+  "name": "accounting",
+  "version": "1.0.0",
+  "displayName": "Accounting",
+  "description": "Process receipts, track expenses in Google Sheets, reconcile records, and generate entertainment supplement tables for Field Museum procurement card accounting.",
+  "author": "brunoasm",
+  "source": "https://github.com/brunoasm/my_claude_skills",
+  "license": "Apache-2.0",
+  "keywords": ["accounting", "receipts", "expenses", "google-sheets", "procurement"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "accounting",
+      "description": "Activate the accounting and receipt processing workflow"
+    }
+  ]
+}

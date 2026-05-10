@@ -21,5 +21,75 @@
       "path": "plugins/scientific-writer",
       "keywords": ["scientific", "writing", "research", "academic", "citations", "LaTeX"]
     }
+  ],
+  "sources": [
+    {
+      "name": "brunoasm/my_claude_skills",
+      "displayName": "B. de Medeiros' Claude Skills",
+      "author": "brunoasm",
+      "url": "https://github.com/brunoasm/my_claude_skills",
+      "plugins": [
+        {
+          "name": "think-deeply",
+          "displayName": "Think Deeply",
+          "version": "1.0.0",
+          "description": "Enforces structured multi-perspective analysis before responding to confirmation-seeking questions, leading statements, or binary choices.",
+          "author": "brunoasm",
+          "source": "general-skills@brunoasm/my_claude_skills",
+          "path": "plugins/think-deeply",
+          "keywords": ["reasoning", "analysis", "critical-thinking", "multi-perspective"]
+        },
+        {
+          "name": "extract-from-pdfs",
+          "displayName": "Extract from PDFs",
+          "version": "1.0.0",
+          "description": "Extract structured data from scientific PDF collections for systematic reviews, meta-analyses, and database creation.",
+          "author": "brunoasm",
+          "source": "general-skills@brunoasm/my_claude_skills",
+          "path": "plugins/extract-from-pdfs",
+          "keywords": ["pdf", "extraction", "scientific", "literature-review", "database"]
+        },
+        {
+          "name": "accounting",
+          "displayName": "Accounting",
+          "version": "1.0.0",
+          "description": "Process receipts, track expenses in Google Sheets, reconcile records, and generate entertainment supplement tables.",
+          "author": "brunoasm",
+          "source": "general-skills@brunoasm/my_claude_skills",
+          "path": "plugins/accounting",
+          "keywords": ["accounting", "receipts", "expenses", "google-sheets", "procurement"]
+        },
+        {
+          "name": "busco-phylogeny",
+          "displayName": "BUSCO Phylogeny",
+          "version": "1.0.0",
+          "description": "Generate phylogenies from genome assemblies using BUSCO/compleasm-based single-copy orthologs with scheduler-aware workflow generation.",
+          "author": "brunoasm",
+          "source": "bioinfo-skills@brunoasm/my_claude_skills",
+          "path": "plugins/busco-phylogeny",
+          "keywords": ["bioinformatics", "phylogenomics", "busco", "phylogeny", "genomics"]
+        },
+        {
+          "name": "biogeobears",
+          "displayName": "BioGeoBEARS",
+          "version": "1.0.0",
+          "description": "Set up and execute phylogenetic biogeographic analyses using BioGeoBEARS in R with input validation and RMarkdown generation.",
+          "author": "brunoasm",
+          "source": "bioinfo-skills@brunoasm/my_claude_skills",
+          "path": "plugins/biogeobears",
+          "keywords": ["bioinformatics", "biogeography", "phylogeny", "R", "ancestral-ranges"]
+        },
+        {
+          "name": "emu-bulk-upload",
+          "displayName": "Emu Bulk Upload",
+          "version": "1.0.0",
+          "description": "Help museum insect curators bulk upload specimen data to the Emu database at FMNH.",
+          "author": "brunoasm",
+          "source": "museum-skills@brunoasm/my_claude_skills",
+          "path": "plugins/emu-bulk-upload",
+          "keywords": ["museum", "specimens", "entomology", "emu", "database", "FMNH"]
+        }
+      ]
+    }
   ]
 }

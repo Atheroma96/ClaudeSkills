@@ -1,0 +1,17 @@
+{
+  "name": "emu-bulk-upload",
+  "version": "1.0.0",
+  "displayName": "Emu Bulk Upload",
+  "description": "Help museum insect curators bulk upload specimen data to the Emu database. Maps any input format to Emu's template, matches localities to existing records, and guides users through the upload process.",
+  "author": "brunoasm",
+  "source": "https://github.com/brunoasm/my_claude_skills",
+  "license": "Apache-2.0",
+  "keywords": ["museum", "specimens", "entomology", "emu", "database", "FMNH"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "emu-bulk-upload",
+      "description": "Activate the Emu bulk upload workflow for specimen data"
+    }
+  ]
+}

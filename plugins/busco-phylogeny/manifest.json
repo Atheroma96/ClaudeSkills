@@ -1,0 +1,17 @@
+{
+  "name": "busco-phylogeny",
+  "version": "1.0.0",
+  "displayName": "BUSCO Phylogeny",
+  "description": "Generate phylogenies from genome assemblies using BUSCO/compleasm-based single-copy orthologs. Supports SLURM, PBS, cloud, and local schedulers with complete workflow generation.",
+  "author": "brunoasm",
+  "source": "https://github.com/brunoasm/my_claude_skills",
+  "license": "Apache-2.0",
+  "keywords": ["bioinformatics", "phylogenomics", "busco", "phylogeny", "genomics"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "busco-phylogeny",
+      "description": "Activate the BUSCO-based phylogenomics workflow generator"
+    }
+  ]
+}

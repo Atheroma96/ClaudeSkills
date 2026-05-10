@@ -1,0 +1,17 @@
+{
+  "name": "think-deeply",
+  "version": "1.0.0",
+  "displayName": "Think Deeply",
+  "description": "Enforces structured multi-perspective analysis before responding to confirmation-seeking questions, leading statements, binary choices, or assumption-laden queries.",
+  "author": "brunoasm",
+  "source": "https://github.com/brunoasm/my_claude_skills",
+  "license": "Apache-2.0",
+  "keywords": ["reasoning", "analysis", "critical-thinking", "multi-perspective"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "think-deeply",
+      "description": "Activate structured deep analysis for the current session"
+    }
+  ]
+}
