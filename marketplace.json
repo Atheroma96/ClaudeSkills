@@ -2,6 +2,16 @@
   "version": "1",
   "plugins": [
     {
+      "name": "superpowers",
+      "displayName": "Superpowers",
+      "version": "2.1.0",
+      "description": "Official meta-plugin for enhanced reasoning, multi-step planning, deep code analysis, and adversarial self-review.",
+      "author": "claude-plugins-official",
+      "source": "superpowers@claude-plugins-official",
+      "path": "plugins/superpowers",
+      "keywords": ["reasoning", "planning", "code-analysis", "productivity", "official"]
+    },
+    {
       "name": "scientific-writer",
       "displayName": "Scientific Writer",
       "version": "1.0.0",

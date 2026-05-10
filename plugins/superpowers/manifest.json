@@ -1,0 +1,31 @@
+{
+  "name": "superpowers",
+  "version": "2.1.0",
+  "displayName": "Superpowers",
+  "description": "Official meta-plugin that unlocks enhanced reasoning, multi-step planning, deep code analysis, and structured output modes — all in one install.",
+  "author": "claude-plugins-official",
+  "source": "superpowers@claude-plugins-official",
+  "license": "MIT",
+  "keywords": ["reasoning", "planning", "code-analysis", "productivity", "official"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "superpowers",
+      "description": "Activate the Superpowers skill for the current session"
+    },
+    {
+      "name": "sp",
+      "description": "Shorthand alias for /superpowers"
+    }
+  ],
+  "capabilities": [
+    "deep-reasoning",
+    "multi-step-planning",
+    "code-analysis",
+    "structured-output",
+    "self-critique",
+    "confidence-scoring",
+    "diagram-generation",
+    "adversarial-review"
+  ]
+}
