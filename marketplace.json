@@ -1,0 +1,15 @@
+{
+  "version": "1",
+  "plugins": [
+    {
+      "name": "scientific-writer",
+      "displayName": "Scientific Writer",
+      "version": "1.0.0",
+      "description": "AI-assisted scientific writing — abstracts, methods, results, citations, and LaTeX formatting.",
+      "author": "K-Dense-AI",
+      "source": "https://github.com/K-Dense-AI/claude-scientific-writer",
+      "path": "plugins/scientific-writer",
+      "keywords": ["scientific", "writing", "research", "academic", "citations", "LaTeX"]
+    }
+  ]
+}

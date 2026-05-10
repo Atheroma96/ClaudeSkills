@@ -1,0 +1,28 @@
+{
+  "name": "scientific-writer",
+  "version": "1.0.0",
+  "displayName": "Scientific Writer",
+  "description": "AI-assisted scientific writing for researchers — drafts abstracts, methods, results, discussion sections, and formats citations in APA, MLA, Vancouver, and more.",
+  "author": "K-Dense-AI",
+  "source": "https://github.com/K-Dense-AI/claude-scientific-writer",
+  "license": "MIT",
+  "keywords": ["scientific", "writing", "research", "academic", "citations", "LaTeX"],
+  "skillFile": "skill.md",
+  "commands": [
+    {
+      "name": "scientific-writer",
+      "description": "Activate the Scientific Writer skill for the current session"
+    }
+  ],
+  "capabilities": [
+    "abstract-writing",
+    "methods-section",
+    "results-section",
+    "discussion-section",
+    "citation-formatting",
+    "literature-review",
+    "hypothesis-formulation",
+    "statistical-reporting",
+    "latex-formatting"
+  ]
+}
